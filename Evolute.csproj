@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <!-- NuGet metadata -->
+    <IsPackable>true</IsPackable>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    <PackageId>Evolute</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Kerod Kibatu</Authors>
+    <Company>KerVerse</Company>
+    <Product>Evolute</Product>
+    <Description>Modular NEAT and evolutionary computation library for .NET.</Description>
+    <PackageTags>NEAT;Evolution;Genetic Algorithm;Neural Network;Machine Learning</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/kerodkibatu/Evolute</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/kerodkibatu/Evolute</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+</Project>
