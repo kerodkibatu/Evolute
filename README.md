@@ -1,6 +1,6 @@
 ## Evolute
 
-Evolute is a modular C# library for evolutionary computation with first-class NEAT (NeuroEvolution of Augmenting Topologies) support. It helps you evolve neural networks to solve machine learning and simulation problems with a clean, extensible API.
+Evolute is a modular library for evolutionary computation with first-class NEAT (NeuroEvolution of Augmenting Topologies) support. It helps you evolve neural networks to solve machine learning and simulation problems with a clean, extensible API.
 
 ### Highlights
 - Core evolutionary primitives: genomes, mutation, crossover, selection
